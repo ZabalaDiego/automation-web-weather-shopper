@@ -34,7 +34,7 @@ The application automates a temperature-based shopping flow where users purchase
 ### 1. Clone the repository
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/ZabalaDiego/automation-web-weather-shopper.git
 cd automation-web-weather-shopper
 ```
 
